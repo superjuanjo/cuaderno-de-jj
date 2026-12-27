@@ -55,7 +55,7 @@ function Header() {
             </Link>
 
             <nav>
-                <NavLink to="/libro">Cuando fuimos Dioses test</NavLink>
+                <NavLink to="/libro">Cuando fuimos Dioses</NavLink>
                 <NavLink to="/textos">Miscelanea</NavLink>
                 <NavLink to="/colectiva">Endecasilabeando</NavLink>
                 <NavLink to="/insultator">Insultator</NavLink>
